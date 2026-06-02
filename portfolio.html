@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Feed My Belly | Brand Identity Case Study</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--green:#0f642e;
+--red:#b60a12;
+--yellow:#f99e09;
+--orange:#ff6c00;
+--cream:#efe1c6;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'mahaputra',sans-serif;
+background:#0f642e;
+overflow-x:hidden;
+color:#111;
+}
+
+/* HERO VIDEO */
+
+.hero{
+position:relative;
+height:100vh;
+overflow:hidden;
+}
+
+.hero video{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.hero::before{
+content:'';
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.55);
+z-index:1;
+}
+
+.hero-content{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+text-align:center;
+z-index:2;
+color:white;
+width:90%;
+}
+
+.hero-subtitle{
+letter-spacing:6px;
+text-transform:uppercase;
+font-size:14px;
+color:var(--yellow);
+margin-bottom:20px;
+}
+
+.hero-title{
+font-size:100px;
+font-weight:700;
+line-height:1;
+margin-bottom:20px;
+}
+
+.hero-text{
+font-size:28px;
+max-width:1000px;
+letter-spacing:3px;
+color:#EFE1C6;
+margin:auto;
+line-height:1.5;
+}
+
+/* SECTIONS */
+
+.section{
+padding:60px 3%;
+}
+
+.section-title{
+font-size:60px;
+color:var(--green);
+margin-bottom:60px;
+text-transform:uppercase;
+text-align:center;
+}
+
+.full-image{
+width:100%;
+display:block;
+border-radius:25px;
+border:3px solid transparent;
+
+background:
+linear-gradient(#fff,#fff) padding-box,
+linear-gradient(
+90deg,
+#0f642e,
+#f99e09,
+#ff6c00,
+#b60a12,
+#0f642e
+) border-box;
+
+background-size:300% 300%;
+
+animation:borderGlow 6s linear infinite;
+
+box-shadow:
+0 0 10px rgba(15,100,46,.3),
+0 0 20px rgba(249,158,9,.3),
+0 0 30px rgba(255,108,0,.2);
+}
+
+/* BRAND INTRO */
+
+.brand-intro{
+max-width:1000px;
+margin:auto;
+text-align:center;
+}
+
+.brand-intro h2{
+font-size:70px;
+margin-bottom:50px;
+color:var(--green);
+}
+
+.brand-intro p{
+font-size:22px;
+line-height:2;
+color:#444;
+}
+
+/* STORY */
+
+.story-grid{
+display:grid;
+grid-template-columns:0fr;
+gap:50px;
+}
+
+.story-text{
+font-size:20px;
+line-height:2;
+max-width:1000px;
+margin:auto;
+text-align:center;
+}
+
+/* GRAPHICS */
+
+.graphics-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.graphics-grid img{
+width:100%;
+border-radius:25px;
+display:block;
+}
+
+/* ANIMATION */
+
+.reveal{
+opacity:0;
+transform:translateY(80px);
+transition:1s ease;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.hero-title{
+font-size:55px;
+}
+
+.hero-text{
+font-size:18px;
+}
+
+.section-title{
+font-size:40px;
+}
+
+.brand-intro h2{
+font-size:45px;
+}
+
+.graphics-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+.hero-logo{
+width:420px;
+max-width:90%;
+margin-bottom:30px;
+filter:drop-shadow(0 10px 30px rgba(0,0,0,.3));
+animation:logoPopup 2s ease forwards;
+opacity:0;
+}
+
+.scroll-indicator{
+margin-top:50px;
+font-size:26px;
+font-weight:600;
+letter-spacing:6px;
+color:#EFE1C6;
+text-transform:uppercase;
+animation:glowText 2s infinite ease-in-out;
+}
+
+@keyframes glowText{
+
+0%{
+opacity:.7;
+text-shadow:
+0 0 5px rgba(239,225,198,.3),
+0 0 10px rgba(239,225,198,.2);
+}
+
+50%{
+opacity:1;
+text-shadow:
+0 0 10px rgba(239,225,198,.8),
+0 0 20px rgba(239,225,198,.6),
+0 0 30px rgba(239,225,198,.4);
+}
+
+100%{
+opacity:.7;
+text-shadow:
+0 0 5px rgba(239,225,198,.3),
+0 0 10px rgba(239,225,198,.2);
+}
+
+}
+
+.scroll-arrow{
+font-size:40px;
+margin-top:2px;
+animation:bounceArrow 1.8s infinite;
+}
+
+@keyframes bounceArrow{
+
+0%{
+transform:translateY(0);
+opacity:.4;
+}
+
+50%{
+transform:translateY(15px);
+opacity:1;
+}
+
+100%{
+transform:translateY(0);
+opacity:.4;
+}
+
+}
+
+.story-content p{
+font-size:28px;
+line-height:2;
+margin-bottom:40px;
+color:#222;
+font-weight:300;
+text-align:center;
+max-width:1400px;
+margin-left:auto;
+margin-right:auto;
+}
+
+.pattern-single{
+display:flex;
+justify-content:center;
+}
+
+.pattern-image{
+width:100%;
+max-width:1400px;
+display:block;
+border-radius:25px;
+}
+
+.animated-bg{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+background:
+radial-gradient(circle at 20% 20%, rgba(15,100,46,.15), transparent 50%),
+radial-gradient(circle at 80% 30%, rgba(255,108,0,.15), transparent 50%),
+radial-gradient(circle at 50% 80%, rgba(249,158,9,.15), transparent 50%),
+#efe1c6;
+animation:bgMove 15s ease-in-out infinite alternate;
+}
+
+@keyframes bgMove{
+
+0%{
+transform:scale(1) translate(0,0);
+}
+
+100%{
+transform:scale(1.1) translate(-20px,-20px);
+}
+
+}
+
+@keyframes logoPopup{
+
+0%{
+opacity:0;
+transform:translateY(80px) scale(.5);
+filter:blur(25px);
+}
+
+60%{
+opacity:1;
+transform:translateY(-10px) scale(1.08);
+filter:blur(3px);
+}
+
+100%{
+opacity:1;
+transform:translateY(0) scale(1);
+filter:blur(0);
+}
+
+}
+
+.portfolio-image{
+opacity:0;
+transform:translateY(80px) scale(.9);
+transition:all 1s ease;
+border-radius:25px;
+}
+
+.portfolio-image.show{
+opacity:1;
+transform:translateY(0) scale(1);
+}
+
+@keyframes borderGlow{
+
+0%{
+background-position:0% 50%;
+}
+
+100%{
+background-position:300% 50%;
+}
+
+}
+
+.full-image:hover{
+
+transform:scale(1.02);
+
+box-shadow:
+0 0 15px rgba(15,100,46,.5),
+0 0 30px rgba(249,158,9,.5),
+0 0 45px rgba(255,108,0,.4);
+
+transition:.4s ease;
+
+}
+
+/* FOOD TRUCK SECTION */
+
+.truck-video-container{
+width:80%;
+margin:0 auto 40px auto;
+}
+
+.truck-video-container video{
+width:100%;
+display:block;
+border-radius:25px;
+box-shadow:
+0 0 15px rgba(15,100,46,.5),
+0 0 30px rgba(249,158,9,.4);
+}
+
+/* LAYOUTS */
+
+.truck-layout-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+margin-bottom:20px;
+}
+
+/* FINAL SHOWCASE */
+
+.truck-view-grid{
+display:grid;
+grid-template-columns:1fr 1fr 1fr;
+gap:20px;
+}
+
+/* MENU SECTION */
+
+.menu-mockup{
+margin-bottom:25px;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px;
+}
+
+/* PACKAGING */
+
+.packaging-space{
+margin-top:25px;
+}
+
+.packaging-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px;
+margin-top:25px;
+margin-bottom:25px;
+}
+
+/* STAFF BRANDING */
+
+.staff-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px;
+margin-top:25px;
+}
+
+/* SOCIAL MEDIA */
+
+.social-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.social-item{
+position:relative;
+overflow:hidden;
+cursor:pointer;
+border-radius:25px;
+}
+
+.social-item img{
+width:100%;
+display:block;
+transition:.5s;
+}
+
+.social-item:hover img{
+transform:scale(1.08);
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.7);
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:28px;
+font-weight:600;
+letter-spacing:3px;
+opacity:0;
+transition:.4s;
+}
+
+.social-item:hover .overlay{
+opacity:1;
+}
+
+/* LIGHTBOX */
+
+#lightbox{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.95);
+display:none;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+#lightbox img{
+max-width:90%;
+max-height:90%;
+border-radius:20px;
+}
+
+#closeLightbox{
+position:absolute;
+top:30px;
+right:40px;
+font-size:50px;
+color:white;
+cursor:pointer;
+}
+
+/* POSTERS */
+
+.poster-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+}
+
+.poster-item{
+position:relative;
+overflow:hidden;
+cursor:pointer;
+border-radius:25px;
+}
+
+.poster-item img{
+width:100%;
+display:block;
+transition:.5s;
+}
+
+.poster-item:hover img{
+transform:scale(1.08);
+}
+
+.poster-item:hover .overlay{
+opacity:1;
+}
+
+.poster-grid{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:15px;
+}
+
+.poster-item{
+position:relative;
+overflow:hidden;
+cursor:pointer;
+border-radius:20px;
+aspect-ratio:4/5;
+}
+
+.poster-item img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+transition:.5s ease;
+}
+
+.poster-item:hover img{
+transform:scale(1.08);
+}
+
+.signage-text{
+max-width:1000px;
+margin:30px auto 0;
+text-align:center;
+font-size:24px;
+line-height:1.8;
+color:#222;
+font-weight:300;
+}
+
+.portfolio-image{
+cursor:pointer;
+}
+
+.final-section{
+min-height:80vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.final-content{
+max-width:1200px;
+padding:20px;
+}
+
+.final-title{
+font-size:120px;
+font-weight:700;
+letter-spacing:10px;
+margin-bottom:40px;
+color:#0f642e;
+
+text-shadow:
+0 0 10px rgba(15,100,46,.3),
+0 0 20px rgba(249,158,9,.2);
+}
+
+.final-text{
+font-size:28px;
+line-height:2;
+max-width:1000px;
+margin:auto;
+margin-bottom:50px;
+color:#222;
+}
+
+.designer-name{
+font-size:42px;
+letter-spacing:4px;
+color:#0f642e;
+}
+
+@media(max-width:900px){
+
+.final-title{
+font-size:60px;
+}
+
+.final-text{
+font-size:18px;
+}
+
+.designer-name{
+font-size:28px;
+}
+
+}
+
+/* THANK YOU SECTION */
+
+.thankyou-section{
+    padding:120px 3%;
+}
+
+.thankyou-box{
+    background:#efe1c6;
+    border-radius:30px;
+    padding:100px 80px;
+    position:relative;
+
+    border:3px solid transparent;
+
+    background:
+    linear-gradient(#efe1c6,#efe1c6) padding-box,
+    linear-gradient(
+    90deg,
+    #0f642e,
+    #f99e09,
+    #ff6c00,
+    #b60a12,
+    #0f642e
+    ) border-box;
+
+    background-size:300% 300%;
+    animation:borderGlow 8s linear infinite;
+
+    box-shadow:
+    0 0 20px rgba(15,100,46,.2),
+    0 0 40px rgba(249,158,9,.15);
+}
+
+.thankyou-title{
+    text-align:center;
+    font-size:90px;
+    color:#0f642e;
+    margin-bottom:50px;
+    letter-spacing:6px;
+     font-family:'mahaputra', serif;
+}
+
+.thankyou-text{
+    max-width:1400px;
+    margin:auto;
+    text-align:center;
+    font-size:36px;
+    line-height:1.8;
+    color:#222;
+     font-family:'tanggul market', serif;
+}
+
+.designer-name{
+    margin-top:80px;
+    text-align:right;
+    font-size:34px;
+    font-weight:600;
+    color:#111;
+     font-family:'tanggul market', serif;
+}
+
+.designer-name span{
+    font-size:52px;
+    color:#0f642e;
+}
+
+/* Mobile */
+
+@media(max-width:900px){
+
+.thankyou-box{
+    padding:60px 30px;
+}
+
+.thankyou-title{
+    font-size:50px;
+}
+
+.thankyou-text{
+    font-size:20px;
+}
+
+.designer-name{
+    text-align:center;
+    font-size:22px;
+}
+
+.designer-name span{
+    font-size:34px;
+}
+
+}
+
+.thankyou-title{
+    animation:thankGlow 3s ease-in-out infinite;
+}
+
+@keyframes thankGlow{
+
+0%,100%{
+text-shadow:
+0 0 10px rgba(15,100,46,.2);
+}
+
+50%{
+text-shadow:
+0 0 20px rgba(15,100,46,.6),
+0 0 40px rgba(249,158,9,.4);
+}
+
+}
+
+.copyright{
+margin-top:60px;
+font-size:14px;
+opacity:.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="animated-bg"></div>
+
+<!-- HERO VIDEO -->
+
+<section class="hero">
+
+<video autoplay muted loop playsinline>
+<source src="videos/hero cover video.mp4" type="video/mp4">
+</video>
+
+<div class="hero-content">
+
+<img src="images/logo second.png" class="hero-logo">
+
+<p class="hero-text">
+Authentic South Indian flavors brought to the streets <br> 
+through a modern food truck experience
+</p>
+
+<div class="scroll-indicator">
+SCROLL TO EXPLORE
+
+<div class="scroll-arrow">
+⌄⌄⌄⌄
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BRAND COVER -->
+
+<section class="section reveal">
+
+<img src="images/PART 1 ( BRAND COVER).png" class="full-image">
+
+</section>
+
+
+<!-- BRAND STORY -->
+
+<section class="section reveal story-section">
+
+<h2 class="section-title">
+Brand Story
+</h2>
+
+<div class="story-content">
+
+<p>
+Feed My Belly is more than just a South Indian food truck it is a journey of tradition, taste, and heartfelt 
+memories traveling through every street of South India. Built with a passion to serve authentic South Indian 
+tiffins and evening snacks, our mission is to bring pure homemade flavors to every community at a reasonable price without compromising quality or authenticity
+</p>
+
+<p>
+Every recipe at Feed My Belly is prepared with love, inspired by the warmth of traditional kitchens and the 
+unforgettable taste of grandmother’s cooking. From crispy dosas and soft idlis to flavorful snacks and 
+comforting chutneys, every bite is designed to reconnect people with the rich cultural flavors of South India
+
+<p>
+As our food truck travels from place to place, we aim to create not just meals, but emotional experiences where customers feel the comfort of home, the care of family, and the soul of traditional South Indian hospitality.
+ Feed My Belly is a celebration of taste, tradition, and togetherness served fresh on wheels
+</p>
+
+</div>
+
+</section>
+
+<!-- LOGO SYSTEM -->
+
+<section class="section reveal">
+
+<h2 class="section-title">
+Logo System
+</h2>
+
+<img src="images/PART 3 (LOGO SET).png" class="full-image portfolio-image">
+
+</section>
+
+<!-- BRAND COLORS -->
+
+<section class="section reveal">
+
+<h2 class="section-title">
+Brand Colors
+</h2>
+
+<img src="images/PART 4 (BRAND COLORS).png" class="full-image portfolio-image">
+
+</section>
+
+<!-- TYPOGRAPHY -->
+
+<section class="section reveal">
+
+<h2 class="section-title">
+Typography
+</h2>
+
+<img src="images/PART 5 (BRAND FONTS ).png" class="full-image portfolio-image">
+
+</section>
+
+<!-- GRAPHIC ELEMENTS -->
+
+<section class="section reveal">
+
+<h2 class="section-title">
+Graphic Elements
+</h2>
+
+<img src="images/PART 5 ( GRAPHIC ELEMENTS ).png" class="full-image portfolio-image">
+
+</section>
+
+<!-- PATTERN GRAPHICS -->
+
+<section class="section reveal">
+
+<h2 class="section-title">
+Pattern Graphics
+</h2>
+
+<div class="pattern-single">
+
+<img src="images/PART 5 ( GRAPHIC PATTERN ).png" class="pattern-image portfolio-image">
+
+
+</div>
+
+</section>
+
+<!-- FOOD TRUCK SHOWCASE -->
+
+<section class="section reveal">
+
+<h2 class="section-title">
+
+    Food Truck Showcase
+</h2>
+
+<!-- VIDEO -->
+
+<div class="truck-video-container">
+
+<video autoplay muted loop playsinline>
+<source src="videos/food truck 3d.mp4" type="video/mp4">
+</video>
+
+</div>
+
+<!-- LAYOUTS -->
+
+<div class="truck-layout-grid">
+
+<img src="images/PART 7 ( food truck layouts ).png"
+class="full-image portfolio-image">
+
+<img src="images/PART 7 ( food truck serving side ).png"
+class="full-image portfolio-image">
+
+</div>
+
+<!-- FINAL VIEWS -->
+
+<div class="truck-view-grid">
+
+<img src="images/PART 8 ( food truck side ).png"
+class="full-image portfolio-image">
+
+<img src="images/1.png"
+class="full-image portfolio-image">
+
+<img src="images/2.png"
+class="full-image portfolio-image">
+
+</div>
+
+</section>
+
+<!-- MENU DESIGN -->
+
+<section class="section reveal">
+
+<h2 class="section-title">
+Menu Design
+</h2>
+
+<!-- MAIN MOCKUP -->
+
+<div class="menu-mockup">
+
+<img src="images/menu card mockup.png"
+class="full-image portfolio-image">
+
+</div>
+
+<!-- MENU DESIGNS -->
+
+<img src="images/PART 6 ( THE MENU CARD ).png"
+class="full-image portfolio-image">
+
+</section>
+
+<!-- PACKAGING DESIGN -->
+
+<section class="section reveal">
+
+<h2 class="section-title">
+Packaging Design
+</h2>
+
+<!-- IDLI -->
+
+<img src="images/PART 10 ( PACKAGING DESIGN IDLI ).png"
+class="full-image portfolio-image">
+
+<!-- VADA -->
+
+<img src="images/PART 10 ( PACKAGING DESIGN VADA ).png"
+class="full-image portfolio-image packaging-space">
+
+<!-- DOSA -->
+
+<img src="images/PART 10 ( PACKAGING DESIGN DOSA ).png"
+class="full-image portfolio-image packaging-space">
+
+<!-- MOCKUPS -->
+
+<div class="packaging-grid">
+
+<img src="images/idly1.png"
+class="full-image portfolio-image">
+
+<img src="images/idly 2.png"
+class="full-image portfolio-image">
+
+<img src="images/vada 1.png"
+class="full-image portfolio-image">
+
+<img src="images/vada 2.png"
+class="full-image portfolio-image">
+
+</div>
+
+<!-- FINAL HERO MOCKUP -->
+
+<img src="images/dosa.png"
+class="full-image portfolio-image packaging-space">
+
+</section>
+
+<!-- STAFF BRANDING -->
+
+<section class="section reveal">
+
+<h2 class="section-title">
+Staff Branding
+</h2>
+
+<!-- BRANDING PRESENTATION -->
+
+<img src="images/uniform.png"
+class="full-image portfolio-image">
+
+<!-- STAFF MOCKUPS -->
+
+<div class="staff-grid">
+
+<img src="images/uniform 1.png"
+class="full-image portfolio-image">
+
+<img src="images/uniform 2.png"
+class="full-image portfolio-image">
+
+</div>
+
+</section>
+
+<!-- SOCIAL MEDIA -->
+
+<section class="section reveal">
+
+<h2 class="section-title">
+Social Media Campaign
+</h2>
+
+<div class="social-grid">
+
+<div class="social-item">
+<img src="images/FMBFT SOCIAL MEDIA POST 1.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+<div class="social-item">
+<img src="images/FMBFT SOCIAL MEDIA POST 3.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+<div class="social-item">
+<img src="images/FMBFT SOCIAL MEDIA POST 4.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+<div class="social-item">
+<img src="images/FMBFT SOCIAL MEDIA POST 5.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+<div class="social-item">
+<img src="images/FMBFT SOCIAL MEDIA POST 6.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+<div class="social-item">
+<img src="images/FMBFT SOCIAL MEDIA POST 7.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+<div class="social-item">
+<img src="images/FMBFT SOCIAL MEDIA POST 8.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+<div class="social-item">
+<img src="images/FMBFT SOCIAL MEDIA POST 9.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+<div class="social-item">
+<img src="images/FMBFT SOCIAL MEDIA POST 10.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- POSTER CAMPAIGN -->
+
+<section class="section reveal">
+
+<h2 class="section-title">
+Advertisement Campaign
+</h2>
+
+<div class="poster-grid">
+
+<div class="poster-item">
+<img src="images/FMBFT ads post 2.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+<div class="poster-item">
+<img src="images/FMBFT ads post 3.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+<div class="poster-item">
+<img src="images/FMBFT ads post 4.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+<div class="poster-item">
+<img src="images/FMBFT ads post 5 copy.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+<div class="poster-item">
+<img src="images/FMBFT ads post 6.png">
+<div class="overlay">CLICK TO VIEW</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- SIGNAGE DESIGN -->
+
+<section class="section reveal">
+
+<h2 class="section-title">
+Signage Design
+</h2>
+
+<img src="images/signage image.png"
+class="full-image portfolio-image">
+
+</section>
+
+<!-- THANK YOU SECTION -->
+
+<section class="thankyou-section reveal">
+
+    <div class="thankyou-box">
+
+        <h2 class="thankyou-title">
+            THANK YOU
+        </h2>
+
+        <p class="thankyou-text">
+            Thank you for exploring the Feed My Belly Brand Identity Project.
+            This branding system was designed to create a memorable South Indian
+            food truck experience through authentic flavors, vibrant visuals,
+            and meaningful storytelling.
+        </p>
+
+        <div class="designer-name">
+            Designed & Presented By <br>
+            <span>Valaboju Akhil</span>
+        </div>
+
+    </div>
+
+</section>
+
+<p class="copyright">
+© 2026 Feed My Belly Brand Identity Project
+</p>
+
+<script>
+
+const reveals = document.querySelectorAll('.reveal');
+
+window.addEventListener('scroll',()=>{
+
+reveals.forEach(section=>{
+
+const top = section.getBoundingClientRect().top;
+
+if(top < window.innerHeight - 100){
+section.classList.add('active');
+}
+
+});
+
+});
+
+</script>
+
+<script>
+
+const portfolioImages =
+document.querySelectorAll('.portfolio-image');
+
+const imageObserver =
+new IntersectionObserver((entries)=>{
+
+entries.forEach((entry)=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add('show');
+
+}
+
+});
+
+},{
+threshold:0.2
+});
+
+portfolioImages.forEach((img)=>{
+
+imageObserver.observe(img);
+
+});
+
+</script>
+
+<div id="lightbox">
+
+<span id="closeLightbox">✕</span>
+
+<img id="lightboxImg">
+
+</div>
+
+<script>
+
+/* ALL CLICKABLE IMAGES */
+
+const galleryItems = document.querySelectorAll(
+'.social-item, .poster-item, .portfolio-image'
+);
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+const closeBtn = document.getElementById('closeLightbox');
+
+/* OPEN IMAGE */
+
+galleryItems.forEach(item => {
+
+item.addEventListener('click', () => {
+
+let imgSrc;
+
+if(item.tagName === 'IMG'){
+
+imgSrc = item.src;
+
+}else{
+
+imgSrc = item.querySelector('img').src;
+
+}
+
+lightbox.style.display = 'flex';
+lightboxImg.src = imgSrc;
+
+});
+
+});
+
+/* CLOSE BUTTON */
+
+closeBtn.addEventListener('click', () => {
+
+lightbox.style.display = 'none';
+
+});
+
+/* CLICK OUTSIDE TO CLOSE */
+
+lightbox.addEventListener('click', (e) => {
+
+if(e.target === lightbox){
+
+lightbox.style.display = 'none';
+
+}
+
+});
+
+</script>
+
+</script>
+
+</body>
+</html>
+
